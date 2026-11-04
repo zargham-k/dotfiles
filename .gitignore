@@ -13,3 +13,7 @@ ngrok
 
 
 
+herdr/*
+!herdr/config.toml
+!herdr/close-other-panes.sh
+herdr-app

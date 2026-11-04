@@ -1,0 +1,53 @@
+onboarding = false
+
+[ui.toast]
+delivery = "herdr"
+
+# Keymaps ported from ~/.config/tmux/tmux.conf
+[keys]
+prefix = "ctrl+u"
+
+# tmux: bind r source-file (resize mode moved to shift+r)
+reload_config = "prefix+r"
+resize_mode = "prefix+shift+r"
+
+# tmux: bind h/j/k/l select-pane
+focus_pane_left = "prefix+h"
+focus_pane_down = ""  # TODO: pick a new key
+focus_pane_up = ""    # TODO: pick a new key
+focus_pane_right = "prefix+l"
+
+# tmux: bind | split-window -h / bind - split-window -v
+split_vertical = "prefix+|"
+split_horizontal = "prefix+minus"
+
+# tmux: bind -n C-n next-window / C-b previous-window
+next_tab = "ctrl+n"
+previous_tab = "ctrl+b"
+
+# tmux: bind Enter copy-mode / M-Enter (closest herdr equivalent)
+edit_scrollback = "prefix+enter"
+
+# tmux: prefix d detaches
+detach = "prefix+d"
+
+# navigate mode (prefix+w): j/k move between workspaces
+navigate_workspace_up = "k"
+navigate_workspace_down = "j"
+navigate_pane_up = "shift+k"
+navigate_pane_down = "shift+j"
+
+# agents: next/previous across all workspaces, or jump to agent N
+next_agent = "prefix+j"
+previous_agent = "prefix+k"
+focus_agent = "prefix+alt+1..9"
+
+# tmux-like "kill other panes" (like tmux kill-pane -a)
+[[keys.command]]
+key = "prefix+shift+o"
+type = "shell"
+command = "~/.config/herdr/close-other-panes.sh"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
