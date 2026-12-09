@@ -17,3 +17,5 @@ herdr/*
 !herdr/config.toml
 !herdr/close-other-panes.sh
 herdr-app
+iterm2/*
+!iterm2/profiles.json
