@@ -1,6 +1,5 @@
 .DS_STORE
 gh
-iterm2
 configstore
 gcloud
 github-copilot
@@ -18,4 +17,4 @@ herdr/*
 !herdr/close-other-panes.sh
 herdr-app
 iterm2/*
-!iterm2/profiles.json
+!iterm2/com.googlecode.iterm2.plist
